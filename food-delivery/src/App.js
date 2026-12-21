@@ -1,5 +1,6 @@
 import logo from './logo.svg';
 import './App.css';
+import NotFound from "./components/NotFound/NotFound";
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
           Learn React
         </a>
       </header>
+      <NotFound></NotFound>
     </div>
   );
 }
