@@ -1,0 +1,91 @@
+.restaurants-page {
+    --ink: #1f2a24;
+    --paper: #f4f7f2;
+    --leaf: #2f4a3c;
+    --beet: #8c2f4b;
+    min-height: 100vh;
+    padding: 3rem max(1.25rem, calc((100% - 56rem) / 2));
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Avenir Next", "Segoe UI", sans-serif;
+}
+
+.restaurants-page__title {
+    margin: 0 0 2.5rem;
+    color: var(--leaf);
+    font-family: "Iowan Old Style", "Palatino Linotype", serif;
+    font-size: clamp(2.25rem, 6vw, 3.5rem);
+}
+
+.restaurant-filters {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr)) auto;
+    align-items: end;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+.restaurant-filters__field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.restaurant-filters__field label {
+    color: var(--leaf);
+    font-weight: 600;
+}
+
+.restaurant-filters__field input,
+.restaurant-filters__field select,
+.restaurant-filters__clear {
+    box-sizing: border-box;
+    min-height: 2.75rem;
+    padding: 0.65rem 0.8rem;
+    border: 1px solid #a7b5aa;
+    border-radius: 4px;
+    background: white;
+    color: var(--ink);
+    font: inherit;
+}
+
+.restaurant-filters__field input,
+.restaurant-filters__field select {
+    width: 100%;
+}
+
+.restaurant-filters__clear {
+    cursor: pointer;
+    color: var(--leaf);
+    font-weight: 600;
+}
+
+.restaurant-filters__clear:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+.restaurant-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+    gap: 2.5rem 2rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.restaurant-grid>li {
+    min-width: 0;
+}
+
+@media (max-width: 760px) {
+    .restaurant-filters {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .restaurant-filters {
+        grid-template-columns: 1fr;
+    }
+}

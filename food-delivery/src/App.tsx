@@ -1,6 +1,7 @@
 import React from 'react';
 import logo from './logo.svg';
 import './App.css';
+import Restaurants from "./components/Restaurants/Restaurants";
 import NotFound from "./components/NotFound/NotFound";
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
           Learn React
         </a>
       </header>
+      <Restaurants />
       <NotFound></NotFound>
     </div>
   );

@@ -1,0 +1,67 @@
+.restaurant-card {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.restaurant-card__image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.restaurant-card__heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    margin-top: 0.9rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px dotted var(--leaf, #2f4a3c);
+}
+
+.restaurant-card__name {
+    margin: 0;
+    font-size: 1.35rem;
+    font-family: "Iowan Old Style", "Palatino Linotype", serif;
+}
+
+.restaurant-card__rating {
+    color: var(--beet, #8c2f4b);
+    font-weight: 600;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+.restaurant-card__cuisine {
+    margin: 0.6rem 0 0;
+    color: var(--leaf, #2f4a3c);
+    font-weight: 600;
+}
+
+.restaurant-card__description {
+    margin: 0.6rem 0 1rem;
+    line-height: 1.55;
+}
+
+.restaurant-card__link {
+    align-self: flex-start;
+    margin-top: auto;
+    padding: 0.65rem 1rem;
+    border-radius: 4px;
+    background: var(--leaf, #2f4a3c);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.restaurant-card__cuisine:last-of-type {
+    margin-bottom: 1rem;
+}
+
+.restaurant-card__link:hover {
+    background: #20372b;
+}
