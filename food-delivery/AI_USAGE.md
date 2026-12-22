@@ -1,0 +1,1 @@
+- Dish Details page: used Claude to generate the page, useDish hook, dish service and tests, and to help add the route.

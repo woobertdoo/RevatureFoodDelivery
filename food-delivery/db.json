@@ -1,0 +1,11 @@
+{
+  "dishes": [
+    {
+      "id": "1",
+      "name": "Margherita Pizza",
+      "price": 11.5,
+      "description": "A classic pizza with tomato, mozzarella and basil.",
+      "imageUrl": "https://placehold.co/320x240"
+    }
+  ]
+}
