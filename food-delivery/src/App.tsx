@@ -1,20 +1,25 @@
 import React from 'react';
-import logo from './logo.svg';
 import './App.css';
 import MenuPage from './components/menu/MenuPage';
 import NotFound from './components/NotFound/NotFound';
-import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
+import Login from './components/Login/Login';
+import Home from './components/Home/Home';
+import { AuthProvider } from './context/AuthContext';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
 
 function App() {
     return (
-        <BrowserRouter>
-            <nav>
-                <Link to="/restaurant">View Menu</Link>
+        <AuthProvider>
+            <BrowserRouter>
                 <Routes>
+                    <Route path="/" element={<Home />} />
+                    <Route path="/login" element={<Login />} />
+                    <Route path="/restaurants" element={<MenuPage />} />
                     <Route path="/restaurant" element={<MenuPage />} />
+                    <Route path="*" element={<NotFound />} />
                 </Routes>
-            </nav>
-        </BrowserRouter>
+            </BrowserRouter>
+        </AuthProvider>
     );
 }
 
