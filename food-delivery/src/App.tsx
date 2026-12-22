@@ -1,28 +1,20 @@
-import React from "react";
-import logo from "./logo.svg";
-import "./App.css";
-import MenuPage from "./components/menu/MenuPage";
-import NotFound from "./components/NotFound/NotFound";
+import React from 'react';
+import logo from './logo.svg';
+import './App.css';
+import MenuPage from './components/menu/MenuPage';
+import NotFound from './components/NotFound/NotFound';
+import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
 
 function App() {
     return (
-        <div className="App">
-            <header className="App-header">
-                <img src={logo} className="App-logo" alt="logo" />
-                <p>
-                    Edit <code>src/App.tsx</code> and save to reload.
-                </p>
-                <a
-                    className="App-link"
-                    href="https://reactjs.org"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    Learn React
-                </a>
-            </header>
-            <MenuPage></MenuPage>
-        </div>
+        <BrowserRouter>
+            <nav>
+                <Link to="/restaurant">View Menu</Link>
+                <Routes>
+                    <Route path="/restaurant" element={<MenuPage />} />
+                </Routes>
+            </nav>
+        </BrowserRouter>
     );
 }
 

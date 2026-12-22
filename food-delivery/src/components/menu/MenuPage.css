@@ -7,12 +7,12 @@
     padding: 3rem max(1.25rem, calc((100% - 56rem) / 2));
     background: var(--paper);
     color: var(--ink);
-    font-family: "Avenir Next", "Segoe UI", sans-serif;
+    font-family: 'Avenir Next', 'Segoe UI', sans-serif;
 }
 
 .menu-page__title,
 .menu-item__name {
-    font-family: "Iowan Old Style", "Palatino Linotype", serif;
+    font-family: 'Iowan Old Style', 'Palatino Linotype', serif;
 }
 
 .menu-page__title {
