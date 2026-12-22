@@ -42,7 +42,7 @@ test('redirects to home and persists auth without a password', async () => {
   fireEvent.submit(screen.getByRole('button', { name: /login/i }));
 
   await waitFor(() => {
-    expect(screen.getByRole('heading', { name: /welcome, demo/i }))
+    expect(screen.getByRole('heading', { name: /welcome.*demo/i }))
       .toBeInTheDocument();
   });
 

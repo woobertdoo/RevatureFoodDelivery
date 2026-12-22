@@ -6,8 +6,10 @@ const Home = () => {
 
     return (
         <main>
-            <h1>Welcome{user ? `, ${user.firstName}` : ''}</h1>
+            <h1>Welcome to Team 8's Food Delivery Application{user ? `, ${user.firstName}` : ''}</h1>
             <Link to="/restaurants">View Restaurants</Link>
+            <br />
+            <Link to="/login">Login</Link>
         </main>
     );
 };
