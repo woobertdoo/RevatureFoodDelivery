@@ -6,4 +6,5 @@ export interface Dish {
     /** One sentence */
     description: string;
     imageUrl: string;
+    restaurant?: string;
 }
