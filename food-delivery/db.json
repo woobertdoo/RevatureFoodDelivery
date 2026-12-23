@@ -1,0 +1,32 @@
+{
+  "dishes": [
+    {
+      "id": "burrata",
+      "name": "Burrata and tomatoes",
+      "price": 14,
+      "description": "Creamy burrata with heirloom tomatoes, basil oil and grilled sourdough.",
+      "imageUrl": "https://placehold.co/600x450/2f4a3c/f4f7f2?text=Burrata"
+    },
+    {
+      "id": "risotto",
+      "name": "Mushroom risotto",
+      "price": 21,
+      "description": "Slow-stirred arborio rice with roasted mushrooms, thyme and aged parmesan.",
+      "imageUrl": "https://placehold.co/600x450/2f4a3c/f4f7f2?text=Risotto"
+    },
+    {
+      "id": "salmon",
+      "name": "Seared salmon",
+      "price": 26,
+      "description": "Crisp-skinned salmon over lemon potatoes with charred green beans.",
+      "imageUrl": "https://placehold.co/600x450/2f4a3c/f4f7f2?text=Salmon"
+    },
+    {
+      "id": "tart",
+      "name": "Dark chocolate tart",
+      "price": 10,
+      "description": "A rich chocolate tart finished with sea salt and whipped cream.",
+      "imageUrl": "https://placehold.co/600x450/2f4a3c/f4f7f2?text=Tart"
+    }
+  ]
+}
