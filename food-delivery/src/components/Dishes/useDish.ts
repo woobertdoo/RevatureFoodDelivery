@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
-import { Dish, getDish } from '../services/dishService';
+import { Dish, getDish } from '../../services/dishService';
+
 
 export function useDish(id: string) {
   const [result, setResult] = useState<{ id: string; dish?: Dish; error?: string }>();

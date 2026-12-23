@@ -1,0 +1,19 @@
+.dish-details {
+    max-width: 32rem;
+    margin: 0 auto;
+}
+
+.dish-details button {
+    padding: 0.5rem 1rem;
+    margin: 0 0.5rem 0 0;
+    border: 1px solid var(--leaf);
+    border-radius: 4px;
+    background: var(--leaf);
+    color: var(--paper);
+    cursor: pointer;
+}
+
+.dish-details button:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
