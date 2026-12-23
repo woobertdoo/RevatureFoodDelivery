@@ -2,9 +2,12 @@ import React, { createContext, useContext, useState, ReactNode } from 'react';
 import { Dish } from '../Menu/menuTypes';
 
 interface CartContextType {
-    items: Dish[];
-    addItem: (dish: Dish) => void;
-    removeItem: (id: string) => void;
+  items: Dish[];
+  addItem: (dish: Dish) => void;
+  removeItem: (id: string) => void;
+  clearCart: () => void;
+  totalPrice: number;
+  totalItemCount: number;
 }
 
 const CartContext = createContext<CartContextType | undefined>(undefined);
@@ -25,11 +28,18 @@ const CartProvider: React.FC<CartProviderProps> = ({ initialDishes, children }) 
         setItems((prev) => prev.filter((item) => item.id !== id));
     };
 
-    return (
-        <CartContext.Provider value={{ items, addItem, removeItem }}>
-            {children}
-        </CartContext.Provider>
-    );
+  const clearCart = () => {
+    setItems([]);
+  };
+
+  const totalPrice = items.reduce((sum, dish) => sum + dish.price, 0);
+  const totalItemCount = items.length;
+
+  return (
+    <CartContext.Provider value={{ items, addItem, removeItem, clearCart, totalPrice, totalItemCount }}>
+      {children}
+    </CartContext.Provider>
+  );
 };
 
 const useCart = (): CartContextType => {

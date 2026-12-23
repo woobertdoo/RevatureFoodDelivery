@@ -1,10 +1,12 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 import { Dish } from '../Menu/menuTypes';
 import { useCart } from './CartContext';
 import './Cart.css';
 
 const Cart: React.FC = () => {
-    const { items, removeItem } = useCart();
+  const { items, removeItem } = useCart();
+  const navigate = useNavigate();
 
     // Group dishes by restaurant while preserving insertion order
     const grouped: Map<string, Dish[]> = new Map();
@@ -18,9 +20,9 @@ const Cart: React.FC = () => {
         grouped.get(key)!.push(dish);
     }
 
-    const handleCheckout = () => {
-        window.location.href = 'components/Checkout/Checkout';
-    };
+  const handleCheckout = () => {
+    navigate('/checkout');
+  };
 
     if (items.length === 0) {
         return (
