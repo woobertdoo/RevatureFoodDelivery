@@ -1,0 +1,83 @@
+.login {
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 2rem 1rem;
+    background: #f5f7f2;
+    color: #222;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.login-content {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.login h1 {
+    margin: 0 0 1.5rem;
+    color: #2f4a3c;
+    font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+    font-size: 2.25rem;
+    line-height: 1.2;
+}
+
+.login-form {
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.login-form label {
+    display: block;
+    margin-bottom: 0.35rem;
+    color: #2f4a3c;
+    font-weight: 600;
+}
+
+.login-form input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 1rem;
+    padding: 0.7rem 0.75rem;
+    border: 2px solid #2f4a3c;
+    border-radius: 3px;
+    background: #fff;
+    color: #222;
+    font: inherit;
+}
+
+.login-form input:focus-visible {
+    outline: 3px solid #8aa894;
+    outline-offset: 2px;
+}
+
+.login-form button {
+    width: 100%;
+    padding: 0.7rem 1.4rem;
+    border: 2px solid #2f4a3c;
+    border-radius: 3px;
+    background: #2f4a3c;
+    color: #f5f7f2;
+    font: inherit;
+    cursor: pointer;
+}
+
+.login-form button:hover:not(:disabled) {
+    opacity: 0.85;
+}
+
+.login-form button:focus-visible {
+    outline: 3px solid #8aa894;
+    outline-offset: 2px;
+}
+
+.login-form button:disabled {
+    cursor: wait;
+    opacity: 0.65;
+}
+
+.login-error {
+    margin: 0 0 1rem;
+    color: #8a2d2d;
+}

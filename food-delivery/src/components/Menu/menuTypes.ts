@@ -5,6 +5,7 @@ export interface Dish {
     price: number;
     /** One sentence */
     description: string;
+    category: string;
     imageUrl: string;
     restaurant?: string;
 }
