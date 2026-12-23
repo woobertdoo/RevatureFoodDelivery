@@ -1,7 +1,9 @@
 {
   "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
     "bootstrap": "^5.3.9",
     "react-bootstrap": "^2.10.10",
-    "react-router-dom": "^6.30.6"
+    "react-router-dom": "^6.30.6",
+    "tailwindcss": "^4.3.5"
   }
 }
