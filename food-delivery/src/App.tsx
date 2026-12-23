@@ -12,6 +12,7 @@ function App() {
                 <Link to="/restaurant">View Menu</Link>
                 <Routes>
                     <Route path="/restaurant" element={<MenuPage />} />
+                    <Route path="*" element={<NotFound />} />
                 </Routes>
             </nav>
         </BrowserRouter>
