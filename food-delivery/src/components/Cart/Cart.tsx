@@ -1,17 +1,10 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Dish } from '../menu/types';
+import { useCart } from './CartContext';
 import './Cart.css';
 
-interface CartProps {
-  dishes: Dish[];
-}
-
-const Cart: React.FC<CartProps> = ({ dishes }) => {
-  const [items, setItems] = useState<Dish[]>(dishes);
-
-  const removeItem = (id: string) => {
-    setItems(prev => prev.filter(item => item.id !== id));
-  };
+const Cart: React.FC = () => {
+  const { items, removeItem } = useCart();
 
   // Group dishes by restaurant while preserving insertion order
   const grouped: Map<string, Dish[]> = new Map();
