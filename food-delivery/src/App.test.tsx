@@ -7,15 +7,10 @@ import {
 } from '@testing-library/react';
 import App from './App';
 
-beforeEach(() => {
-  window.localStorage.clear();
-  window.history.pushState({}, '', '/');
-});
-
-test('renders the home page', () => {
+test('renders cart with checkout button', () => {
   render(<App />);
-  const linkElement = screen.getByRole('link', { name: /view restaurants/i });
-  expect(linkElement).toBeInTheDocument();
+  const checkoutButton = screen.getByText('Checkout');
+  expect(checkoutButton).toBeInTheDocument();
 });
 
 test('shows validation errors for an empty login', () => {

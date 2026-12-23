@@ -1,0 +1,119 @@
+/* Cart Component Styles */
+
+.cart-container {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Avenir Next', 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  position: relative;
+}
+
+.cart-empty {
+  text-align: center;
+  color: var(--ink);
+  font-size: 1.1rem;
+  opacity: 0.7;
+  margin-top: 3rem;
+}
+
+.cart-restaurant-group__title {
+  font-family: 'Iowan Old Style', 'Palatino Linotype', serif;
+  font-size: 1.5rem;
+  color: var(--leaf);
+  margin: 2rem 0 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px dotted var(--leaf);
+}
+
+.cart-restaurant-group__title:first-of-type {
+  margin-top: 0;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.2s ease;
+}
+
+.cart-item:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.cart-item__image {
+  width: 4rem;
+  height: 4rem;
+  object-fit: cover;
+  border-radius: 4px;
+  flex-shrink: 0;
+  background: var(--paper);
+}
+
+.cart-item__details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.cart-item__name {
+  font-family: 'Iowan Old Style', 'Palatino Linotype', serif;
+  font-size: 1.1rem;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cart-item__price {
+  color: var(--beet);
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.cart-item__delete {
+  background: none;
+  border: none;
+  color: var(--beet);
+  font-size: 1.25rem;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.cart-item__delete:hover {
+  background: rgba(140, 47, 75, 0.1);
+}
+
+.cart-checkout-btn {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background: var(--leaf);
+  border: none;
+  padding: 1rem 2.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  font-family: 'Avenir Next', 'Segoe UI', sans-serif;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(47, 74, 60, 0.3);
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cart-checkout-btn:hover {
+  background: var(--ink);
+  box-shadow: 0 6px 16px rgba(31, 42, 36, 0.4);
+}
