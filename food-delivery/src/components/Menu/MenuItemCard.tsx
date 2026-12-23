@@ -1,6 +1,6 @@
 import type { FC } from 'react';
 import './MenuItemCard.css';
-import type { Dish } from './types';
+import type { Dish } from './menuTypes';
 import { Link } from 'react-router-dom';
 
 interface MenuItemCardProps {
