@@ -1,0 +1,51 @@
+.home {
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 2rem 1rem;
+    background: #f5f7f2;
+    color: #222;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+.home-content { max-width: 720px; margin: 0 auto; }
+.home h1, .home h2 { font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif; }
+.home h1 { color: #2f4a3c; font-size: 2.25rem; line-height: 1.2; margin: 0 0 0.5rem; }
+.home-intro { font-size: 1.05rem; margin: 0 0 1.5rem; }
+.home-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 2rem; }
+.home-button {
+    padding: 0.7rem 1.4rem;
+    border: 2px solid #2f4a3c;
+    border-radius: 3px;
+    background: #2f4a3c;
+    color: #f5f7f2;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+.home-button.secondary { background: transparent; color: #2f4a3c; }
+.home-button:hover { opacity: 0.85; }
+.home-button:focus-visible { outline: 3px solid #8aa894; outline-offset: 2px; }
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.home-tile {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 4 / 3;
+    border-radius: 3px;
+    background: #2f4a3c;
+    color: #f5f7f2;
+    font-size: 2rem;
+    font-weight: 700;
+}
+.home h2 {
+    font-size: 1.05rem;
+    margin: 0.75rem 0 0.5rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px dotted #555;
+}
+.home-grid p { margin: 0; font-size: 0.9rem; line-height: 1.5; }
