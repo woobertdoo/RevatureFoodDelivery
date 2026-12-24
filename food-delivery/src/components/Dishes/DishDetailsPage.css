@@ -1,11 +1,31 @@
+.menu-page.dish-page {
+    box-sizing: border-box;
+    min-height: calc(100vh - var(--nav-height, 0px));
+    padding: 1.5rem;
+}
+
 .dish-details {
-    max-width: 32rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem 2rem;
+    align-items: start;
+    max-width: 60rem;
     margin: 0 auto;
+}
+
+.dish-details__back,
+.dish-details__title {
+    grid-column: 1 / -1;
+}
+
+.dish-details .dish-details__title {
+    margin: 0;
+    font-size: 2.5rem;
 }
 
 .dish-details button {
     padding: 0.5rem 1rem;
-    margin: 0 0.5rem 0 0;
+    margin-right: 0.5rem;
     border: 1px solid var(--leaf);
     border-radius: 4px;
     background: var(--leaf);
@@ -16,4 +36,22 @@
 .dish-details button:disabled {
     opacity: 0.5;
     cursor: default;
+}
+
+@media (max-width: 700px) {
+    .dish-details {
+        grid-template-columns: 1fr;
+    }
+}
+
+body:has(.dish-page) {
+    margin: 0;
+}
+
+.dish-details .dish-details__image {
+    max-height: calc(100vh - var(--nav-height, 0px) - 12rem);
+}
+
+.menu-page.dish-page {
+    --nav-height: 3rem;
 }

@@ -32,38 +32,45 @@ function DishView({
     };
 
     return (
-        <main className="menu-page">
+        <main className="menu-page dish-page">
             <div className="dish-details">
-                <Link to="/restaurants">← Back to menu</Link>
-                <h1 className="menu-page__title">{dish.name}</h1>
-                <img className="menu-item__image" src={dish.imageUrl} alt={dish.name} />
-                <p className="menu-item__description">{dish.description}</p>
-                <p className="menu-item__price">${dish.price.toFixed(2)}</p>
+                <Link className="dish-details__back" to="/restaurants">← Back to menu</Link>
+                <h1 className="menu-page__title dish-details__title">{dish.name}</h1>
+                <img
+                    className="menu-item__image dish-details__image"
+                    src={dish.imageUrl}
+                    alt={dish.name}
+                />
 
-                <p>
-                    <button
-                        type="button"
-                        aria-label="Decrease quantity"
-                        onClick={() => setQuantity((q) => q - 1)}
-                        disabled={quantity <= 1}
-                    >
-                        −
-                    </button>
-                    <span> {quantity} </span>
-                    <button
-                        type="button"
-                        aria-label="Increase quantity"
-                        onClick={() => setQuantity((q) => q + 1)}
-                        disabled={quantity >= 10}
-                    >
-                        +
-                    </button>
-                </p>
+                <div className="dish-details__info">
+                    <p className="menu-item__description">{dish.description}</p>
+                    <p className="menu-item__price">${dish.price.toFixed(2)}</p>
 
-                <button type="button" onClick={handleAdd} disabled={adding}>
-                    {adding ? 'Adding…' : 'Add to Cart'}
-                </button>
-                {message && <p role="status">{message}</p>}
+                    <p>
+                        <button
+                            type="button"
+                            aria-label="Decrease quantity"
+                            onClick={() => setQuantity((q) => q - 1)}
+                            disabled={quantity <= 1}
+                        >
+                            −
+                        </button>
+                        <span> {quantity} </span>
+                        <button
+                            type="button"
+                            aria-label="Increase quantity"
+                            onClick={() => setQuantity((q) => q + 1)}
+                            disabled={quantity >= 10}
+                        >
+                            +
+                        </button>
+                    </p>
+
+                    <button type="button" onClick={handleAdd} disabled={adding}>
+                        {adding ? 'Adding…' : 'Add to Cart'}
+                    </button>
+                    {message && <p role="status">{message}</p>}
+                </div>
             </div>
         </main>
     );
