@@ -1,0 +1,61 @@
+.navigation {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    width: 100%;
+    box-sizing: border-box;
+    background: #2f4a3c;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.navigation-links {
+    display: flex;
+    flex: 1;
+}
+
+.navigation-link {
+    display: grid;
+    flex: 1;
+    place-items: center;
+    min-height: 3rem;
+    padding: 0 1rem;
+    color: #f5f7f2;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.navigation-link + .navigation-link {
+    border-left: 1px solid #8aa894;
+}
+
+.navigation-link:hover,
+.navigation-link.active {
+    background: #8aa894;
+    color: #2f4a3c;
+}
+
+.navigation-link:focus-visible {
+    outline: 3px solid #f5f7f2;
+    outline-offset: -4px;
+}
+
+.navigation-account-space {
+    display: grid;
+    width: clamp(3.5rem, 10vw, 5rem);
+    place-items: center;
+    border-left: 1px solid #8aa894;
+}
+
+.navigation-logo {
+    width: 2.25rem;
+    height: 2.25rem;
+    box-sizing: border-box;
+    object-fit: contain;
+}
+
+@media (max-width: 480px) {
+    .navigation-account-space {
+        width: 3rem;
+    }
+}

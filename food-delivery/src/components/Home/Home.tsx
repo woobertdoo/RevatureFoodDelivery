@@ -19,12 +19,10 @@ const Home = () => {
 
                 <div className="home-actions">
                     <Link className="home-button" to="/restaurants">View restaurants</Link>
-                    {user ? (
+                    {user && (
                         <button type="button" className="home-button secondary" onClick={logout}>
                             Log out
                         </button>
-                    ) : (
-                        <Link className="home-button secondary" to="/login">Log in</Link>
                     )}
                 </div>
 
