@@ -28,5 +28,36 @@
       "description": "A rich chocolate tart finished with sea salt and whipped cream.",
       "imageUrl": "https://placehold.co/600x450/2f4a3c/f4f7f2?text=Tart"
     }
+  ],
+
+  "restaurants": [
+    {
+      "id": 1,
+      "name": "The Garden Table",
+      "cuisine": "American",
+      "rating": 4.7,
+      "description": "Fresh seasonal salads, sandwiches, and comfort food."
+    },
+    {
+      "id": 2,
+      "name": "Olive & Basil",
+      "cuisine": "Italian",
+      "rating": 4.5,
+      "description": "Handmade pasta and classic Italian dishes."
+    },
+    {
+      "id": 3,
+      "name": "Taco Junction",
+      "cuisine": "Mexican",
+      "rating": 4.2,
+      "description": "Street tacos, burritos, and fresh salsas."
+    },
+    {
+      "id": 4,
+      "name": "Spice Market",
+      "cuisine": "Indian",
+      "rating": 3.8,
+      "description": "Traditional curries, rice, and freshly baked naan."
+    }
   ]
 }
