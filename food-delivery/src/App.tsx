@@ -1,6 +1,5 @@
-import React from 'react';
 import './App.css';
-import MenuPage from './components/menu/MenuPage';
+import MenuPage from './components/Menu/MenuPage';
 import NotFound from './components/NotFound/NotFound';
 import Restaurants from './components/Restaurants/Restaurants';
 import Login from './components/Login/Login';
@@ -11,18 +10,18 @@ import Checkout from './components/Cart/Checkout';
 import { AuthProvider } from './context/AuthContext';
 import { CartProvider } from './components/Cart/CartContext';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import { Dish } from './components/Menu/menuTypes';
+import { dishes } from './components/Menu/menuData';
 
 function App() {
   return (
     <AuthProvider>
-      <CartProvider initialDishes={sampleDishes}>
+      <CartProvider initialDishes={dishes}>
         <BrowserRouter>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/login" element={<Login />} />
-            <Route path="/restaurants" element={<MenuPage />} />
-            <Route path="/restaurant" element={<MenuPage />} />
+            <Route path="/restaurants" element={<Restaurants />} />
+            <Route path="/restaurants/:restaurantId" element={<MenuPage />} />
             <Route
               path="/restaurants/:restaurantId/dishes/:dishId"
               element={<DishDetailsPage onAddToCart={() => { }} />}
