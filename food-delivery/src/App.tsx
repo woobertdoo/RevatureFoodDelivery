@@ -11,12 +11,14 @@ import { AuthProvider } from './context/AuthContext';
 import { CartProvider } from './components/Cart/CartContext';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { dishes } from './components/Menu/menuData';
+import Navigation from './components/Navigation/Navigation';
 
 function App() {
   return (
     <AuthProvider>
       <CartProvider initialDishes={dishes}>
         <BrowserRouter>
+          <Navigation />
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/login" element={<Login />} />

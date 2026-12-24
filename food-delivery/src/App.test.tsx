@@ -4,6 +4,7 @@ import {
   render,
   screen,
   waitFor,
+  within,
 } from '@testing-library/react';
 import App from './App';
 
@@ -11,6 +12,23 @@ test('renders cart with checkout button', () => {
   render(<App />);
   const checkoutButton = screen.getByText('Checkout');
   expect(checkoutButton).toBeInTheDocument();
+});
+
+test('renders the persistent navigation without a home-page login link', () => {
+  window.history.pushState({}, '', '/');
+  render(<App />);
+
+  const navigation = screen.getByRole('navigation', {
+    name: /primary navigation/i,
+  });
+  expect(within(navigation).getByRole('link', { name: 'Home' }))
+    .toHaveAttribute('href', '/');
+  expect(within(navigation).getByRole('link', { name: 'Login' }))
+    .toHaveAttribute('href', '/login');
+
+  expect(within(screen.getByRole('main')).queryByRole('link', {
+    name: /login/i,
+  })).not.toBeInTheDocument();
 });
 
 test('shows validation errors for an empty login', () => {

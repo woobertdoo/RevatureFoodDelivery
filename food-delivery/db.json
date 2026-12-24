@@ -2,45 +2,52 @@
   "dishes": [
     {
       "id": "burrata",
+      "restaurant": "italodisco",
       "name": "Burrata and tomatoes",
       "price": 14,
+      "category": "appetizer",
       "description": "Creamy burrata with heirloom tomatoes, basil oil and grilled sourdough.",
       "imageUrl": "https://placehold.co/600x450/2f4a3c/f4f7f2?text=Burrata"
     },
     {
       "id": "risotto",
+      "restaurant": "italodisco",
       "name": "Mushroom risotto",
+      "category": "pasta",
       "price": 21,
       "description": "Slow-stirred arborio rice with roasted mushrooms, thyme and aged parmesan.",
       "imageUrl": "https://placehold.co/600x450/2f4a3c/f4f7f2?text=Risotto"
     },
     {
       "id": "salmon",
+      "restaurant": "italodisco",
       "name": "Seared salmon",
       "price": 26,
+      "category": "entree",
       "description": "Crisp-skinned salmon over lemon potatoes with charred green beans.",
       "imageUrl": "https://placehold.co/600x450/2f4a3c/f4f7f2?text=Salmon"
     },
     {
       "id": "tart",
+      "restaurant": "italodisco",
       "name": "Dark chocolate tart",
       "price": 10,
+      "category": "dessert",
       "description": "A rich chocolate tart finished with sea salt and whipped cream.",
       "imageUrl": "https://placehold.co/600x450/2f4a3c/f4f7f2?text=Tart"
     }
   ],
-
   "restaurants": [
     {
-      "id": 1,
+      "id": "gardentable",
       "name": "The Garden Table",
       "cuisine": "American",
       "rating": 4.7,
       "description": "Fresh seasonal salads, sandwiches, and comfort food."
     },
     {
-      "id": 2,
-      "name": "Olive & Basil",
+      "id": "italodisco",
+      "name": "Italo Disco",
       "cuisine": "Italian",
       "rating": 4.5,
       "description": "Handmade pasta and classic Italian dishes."
