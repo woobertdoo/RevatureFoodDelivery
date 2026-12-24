@@ -1,7 +1,7 @@
 .home {
     min-height: 100vh;
     box-sizing: border-box;
-    padding: 2rem 1rem;
+    padding: 4rem 1rem 2rem;
     background: #f5f7f2;
     color: #222;
     font-family: 'Segoe UI', system-ui, sans-serif;
@@ -10,14 +10,22 @@
 .home h1, .home h2 { font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif; }
 .home h1 { color: #2f4a3c; font-size: 2.25rem; line-height: 1.2; margin: 0 0 0.5rem; }
 .home-intro { font-size: 1.05rem; margin: 0 0 1.5rem; }
-.home-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 2rem; }
+.home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+}
 .home-button {
-    padding: 0.7rem 1.4rem;
+    padding: 1.1rem 2.4rem;
     border: 2px solid #2f4a3c;
     border-radius: 3px;
     background: #2f4a3c;
     color: #f5f7f2;
     font: inherit;
+    font-size: 1.25rem;
+    font-weight: 600;
     text-decoration: none;
     cursor: pointer;
 }
