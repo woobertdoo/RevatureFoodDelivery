@@ -6,6 +6,12 @@ export interface Dish {
     /** One sentence */
     description: string;
     category: string;
+    vegetarian?: boolean;
     imageUrl: string;
     restaurant?: string;
+}
+
+export interface DishFilters {
+    category?: string;
+    vegetarian?: boolean;
 }

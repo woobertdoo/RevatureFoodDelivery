@@ -1,18 +1,18 @@
 import MenuItemCard from './MenuItemCard';
-import { dishes as defaultDishes } from './menuData';
+import { useState, useEffect } from 'react';
 import type { Dish } from './menuTypes';
 import './MenuPage.css';
 import { FC } from 'react';
+import { useParams } from 'react-router-dom';
+import { useMenu } from './useMenu';
 
 interface MenuPageProps {
     restaurantName?: string;
-    dishes?: Dish[];
 }
 
-const MenuPage: FC<MenuPageProps> = ({
-    restaurantName = 'The Garden Table',
-    dishes = defaultDishes,
-}: MenuPageProps) => {
+const MenuPage: FC<MenuPageProps> = ({}: MenuPageProps) => {
+    const { restaurantId } = useParams<{ restaurantId: string }>();
+    const { dishes, restaurantName } = useMenu({}, restaurantId as string);
     return (
         <main className="menu-page">
             <h1 className="menu-page__title">{restaurantName}</h1>
