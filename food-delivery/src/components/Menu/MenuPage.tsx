@@ -1,8 +1,8 @@
-import MenuItemCard from "./MenuItemCard";
-import { dishes as defaultDishes } from "./menuData";
-import type { Dish } from "./types";
-import "./MenuPage.css";
-import { FC } from "react";
+import MenuItemCard from './MenuItemCard';
+import { dishes as defaultDishes } from './menuData';
+import type { Dish } from './menuTypes';
+import './MenuPage.css';
+import { FC } from 'react';
 
 interface MenuPageProps {
     restaurantName?: string;
@@ -10,7 +10,7 @@ interface MenuPageProps {
 }
 
 const MenuPage: FC<MenuPageProps> = ({
-    restaurantName = "The Garden Table",
+    restaurantName = 'The Garden Table',
     dishes = defaultDishes,
 }: MenuPageProps) => {
     return (
